@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Romcom Corner – A Fan Page for Romantic Comedies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+  <nav class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container-fluid px-3 px-lg-4">
+      <a class="navbar-brand" href="#home">Romcom Corner</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#how-to-lose-a-guy">Big 4</a></li>
+        <li class="nav-item"><a class="nav-link" href="recommendations.html">More Romcoms</a></li>
+        <li class="nav-item"><a class="nav-link" href="favorites.html">Favorites <span class="badge rounded-pill d-none" id="favCount">0</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="wishlist.html">Wishlist <span class="badge rounded-pill d-none" id="wishCount">0</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Dev</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <button class="sound" id="soundBtn" aria-label="Turn sound on">🔇 Sound off</button>
+
+  <!-- HOME -->
+  <header class="hero" id="home">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="hero-inner">
+      <h1>Love is funny,<br><em>especially on screen.</em></h1>
+      <p>A collection of favorite romantic comedies that never fail to make you smile.</p>
+      <a class="scroll-hint" href="#how-to-lose-a-guy">Start scrolling ↓</a>
+    </div>
+  </header>
+
+  <!-- FILM 1 -->
+  <section class="film right" id="how-to-lose-a-guy" style="--bg1:#ffe3ea; --bg2:#ffd2c4; --accent:#e0698a; --ink:#4d3340;">
+    <video class="bg-video" autoplay muted loop playsinline preload="metadata">
+      <source src="videos/how-to-lose-a-guy.mp4" type="video/mp4">
+    </video>
+    <div class="veil"></div>
+    <article class="film-card">
+      <span class="year">2003</span>
+      <h2>How to Lose a Guy in 10 Days</h2>
+      <div class="chips"><span>Comedy</span><span>Romance</span><span>Kate Hudson</span><span>Matthew McConaughey</span></div>
+      <p>Andie Anderson, a fashion magazine columnist, wants to be taken seriously with an article about the mistakes that make guys run. She has ten days to prove it on one unlucky man.</p>
+      <p>The catch: Ben, the guy she picks, has just bet his colleagues that he can make any woman fall in love with him in ten days. Two schemes collide, and real feelings start to get in the way.</p>
+      <table class="facts">
+        <tbody>
+          <tr><th scope="row">Director</th><td>Donald Petrie</td></tr>
+          <tr><th scope="row">Setting</th><td>New York City</td></tr>
+        </tbody>
+      </table>
+      <div class="film-actions">
+        <button type="button" class="act act-fav" data-action="fav" data-id="how-to-lose-a-guy"></button>
+        <button type="button" class="act act-wish" data-action="wish" data-id="how-to-lose-a-guy"></button>
+      </div>
+    </article>
+  </section>
+
+  <!-- FILM 2 -->
+  <section class="film left" id="ten-things" style="--bg1:#e9e1ff; --bg2:#d6e4ff; --accent:#8a74d6; --ink:#3d3858;">
+    <video class="bg-video" autoplay muted loop playsinline preload="metadata">
+      <source src="videos/10-things-i-hate-about-you.mp4" type="video/mp4">
+    </video>
+    <div class="veil"></div>
+    <article class="film-card">
+      <span class="year">1999</span>
+      <h2>10 Things I Hate About You</h2>
+      <div class="chips"><span>Comedy</span><span>Romance</span><span>Julia Stiles</span><span>Heath Ledger</span></div>
+      <p>At Padua High, Bianca can only date once her older sister Kat does too. The problem is that Kat is sharp-tongued, fiercely independent, and not interested in anyone.</p>
+      <p>So Cameron pays Patrick, the school's mysterious loner, to take Kat out. It starts as a job, but Patrick slowly starts to care for real. Loosely inspired by Shakespeare's The Taming of the Shrew.</p>
+      <table class="facts">
+        <tbody>
+          <tr><th scope="row">Director</th><td>Gil Junger</td></tr>
+          <tr><th scope="row">Setting</th><td>Seattle</td></tr>
+        </tbody>
+      </table>
+      <div class="film-actions">
+        <button type="button" class="act act-fav" data-action="fav" data-id="ten-things"></button>
+        <button type="button" class="act act-wish" data-action="wish" data-id="ten-things"></button>
+      </div>
+    </article>
+  </section>
+
+  <!-- FILM 3 -->
+  <section class="film right" id="thirteen" style="--bg1:#d9f5ea; --bg2:#ffe7f1; --accent:#3fa58a; --ink:#34484a;">
+    <video class="bg-video" autoplay muted loop playsinline preload="metadata">
+      <source src="videos/13-going-on-30.mp4" type="video/mp4">
+    </video>
+    <div class="veil"></div>
+    <article class="film-card">
+      <span class="year">2004</span>
+      <h2>13 Going on 30</h2>
+      <div class="chips"><span>Comedy</span><span>Romance</span><span>Fantasy</span><span>Jennifer Garner</span><span>Mark Ruffalo</span></div>
+      <p>On her 13th birthday, Jenna feels humiliated and wishes she could just be grown up already. The next morning she wakes up as a 30-year-old woman with a glamorous career at a fashion magazine.</p>
+      <p>Adult life turns out to be nothing like she imagined. With help from her childhood best friend Matt, Jenna learns what really matters.</p>
+      <table class="facts">
+        <tbody>
+          <tr><th scope="row">Director</th><td>Gary Winick</td></tr>
+          <tr><th scope="row">Setting</th><td>New York City</td></tr>
+        </tbody>
+      </table>
+      <div class="film-actions">
+        <button type="button" class="act act-fav" data-action="fav" data-id="thirteen"></button>
+        <button type="button" class="act act-wish" data-action="wish" data-id="thirteen"></button>
+      </div>
+    </article>
+  </section>
+
+  <!-- FILM 4 -->
+  <section class="film left" id="cinderella" style="--bg1:#dcecff; --bg2:#f3e4ff; --accent:#5b8fd9; --ink:#34425e;">
+    <video class="bg-video" autoplay muted loop playsinline preload="metadata">
+      <source src="videos/a-cinderella-story.mp4" type="video/mp4">
+    </video>
+    <div class="veil"></div>
+    <article class="film-card">
+      <span class="year">2004</span>
+      <h2>A Cinderella Story</h2>
+      <div class="chips"><span>Comedy</span><span>Romance</span><span>Hilary Duff</span><span>Chad Michael Murray</span></div>
+      <p>Sam lives with her wicked stepmother and two annoying stepsisters while saving up for her dream college. Her only escape is chatting online with someone who truly understands her.</p>
+      <p>They agree to meet at the Halloween dance. Sam goes in a mask, and that night changes everything. A modern take on the classic Cinderella fairy tale.</p>
+      <table class="facts">
+        <tbody>
+          <tr><th scope="row">Director</th><td>Mark Rosman</td></tr>
+          <tr><th scope="row">Setting</th><td>California</td></tr>
+        </tbody>
+      </table>
+      <div class="film-actions">
+        <button type="button" class="act act-fav" data-action="fav" data-id="cinderella"></button>
+        <button type="button" class="act act-wish" data-action="wish" data-id="cinderella"></button>
+      </div>
+    </article>
+  </section>
+
+  <footer class="site-footer">Made with love for romcom fans. All film rights belong to their respective owners.</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="movies.js"></script>
+  <script src="app.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

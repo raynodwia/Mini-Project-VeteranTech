@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me – Romcom Corner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+
+  <nav class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container-fluid px-3 px-lg-4">
+      <a class="navbar-brand" href="index.html">Romcom Corner</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html#how-to-lose-a-guy">Big 4</a></li>
+        <li class="nav-item"><a class="nav-link" href="recommendations.html">More Romcoms</a></li>
+        <li class="nav-item"><a class="nav-link" href="favorites.html">Favorites <span class="badge rounded-pill d-none" id="favCount">0</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="wishlist.html">Wishlist <span class="badge rounded-pill d-none" id="wishCount">0</span></a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About Me</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="avatar">
+        <img src="images/profile-picture.jpg" alt="Photo of the website creator" onerror="this.remove()">
+        <span>Rayno</span>
+      </div>
+      <div class="about-text">
+        <h2>Hi, I'm <em>Rayno Dwi Anggoro</em></h2>
+        <p>I made this website. I love romantic comedies because they always warm my heart after a long day. I built this as a small corner of the internet to celebrate the films I keep rewatching.</p>
+        <p>If you have another romcom recommendation, let me know!</p>
+        <div class="chips">
+          <span>Romcom lover</span><span>Serial rewatcher</span><span>Soundtrack fan</span>
+        </div>
+        <div class="contact">
+          <a href="mailto:raynodwi@gmail.com">Email</a>
+          <a href="https://instagram.com/rrrayno" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <section class="feedback" id="feedback">
+      <h2>Feedback &amp; film suggestions</h2>
+      <p>Got a critique, an idea, or a romcom I should add? Tell me below.</p>
+      <form id="feedbackForm" novalidate>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label" for="fbName">Your name</label>
+            <input class="form-control" id="fbName" name="fbName" type="text" maxlength="60" required autocomplete="name">
+            <div class="invalid-feedback">Please tell me your name.</div>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="fbEmail">Email <span class="text-muted">(optional, if you want a reply)</span></label>
+            <input class="form-control" id="fbEmail" name="fbEmail" type="email" maxlength="100" autocomplete="email">
+            <div class="invalid-feedback">Please enter a valid email address.</div>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="fbType">What is this about?</label>
+            <select class="form-select" id="fbType" name="fbType" required>
+              <option>Critique &amp; suggestion</option>
+              <option>Movie recommendation</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="col-md-6 d-none" id="movieField">
+            <label class="form-label" for="fbMovie">Movie title</label>
+            <input class="form-control" id="fbMovie" name="fbMovie" type="text" maxlength="100">
+            <div class="invalid-feedback">Which movie would you like me to add?</div>
+          </div>
+          <div class="col-12">
+            <label class="form-label" for="fbMessage">Your message</label>
+            <textarea class="form-control" id="fbMessage" name="fbMessage" rows="5" minlength="10" maxlength="1000" required></textarea>
+            <div class="d-flex justify-content-between">
+              <div class="invalid-feedback">Please write at least 10 characters.</div>
+              <small class="ms-auto text-muted" id="fbCounter">0 / 1000</small>
+            </div>
+          </div>
+          <input type="text" name="fbHoneypot" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="col-12">
+            <button class="btn btn-rose" id="fbSubmit" type="submit">Send message</button>
+          </div>
+        </div>
+        <div id="formStatus" role="status"></div>
+      </form>
+    </section>
+
+    <footer>Made with love for romcom fans. All film rights belong to their respective owners.</footer>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="movies.js"></script>
+  <script src="app.js"></script>
+  <script src="form.js"></script>
+</body>
+</html>
